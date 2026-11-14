@@ -1,4 +1,4 @@
-FROM ://microaofft.com AS build
+FROM ://microsoft.com AS build
 WORKDIR /src
 COPY . .
 RUN dotnet publish -c Release -o /app/publish
