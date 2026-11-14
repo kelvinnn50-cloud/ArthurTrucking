@@ -24,7 +24,7 @@ app.MapStaticAssets();
 app.MapRazorComponents<App>()
     .AddInteractiveServerRenderMode();
 
-var port = Environment.GetEnvironmentVariable("PORT");
+var port = Environment.GetEnvironmentVariable("PORT") ?? "8080";
 if (!string.IsNullOrEmpty(port))
 {
     app.Urls.Clear();
