@@ -1,11 +1,8 @@
 using ArthurTrucking.Components;
 
-var builder = WebApplication.CreateBuilder(new WebApplicationOptions
-                                          {
-                                          Args = args,
-                                          ContentRootPath = AppContext.BaseDirectory,
-                                          WebRootPath = Path.Combine(AppContext.BaseDirectory, "wwwroot")
-                                          });
+Directory.SetCurrentDirectory(AppContext.BaseDirectory);
+var builder = WebApplication.CreateBuilder(args);
+builder.WebHost.UseStaticWebAssets();
 
 // Add services to the container.
 builder.Services.AddRazorComponents()
