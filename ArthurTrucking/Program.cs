@@ -1,3 +1,4 @@
+using System.Globalization;
 using ArthurTrucking.Components;
 
 var builder = WebApplication.CreateBuilder(args);
