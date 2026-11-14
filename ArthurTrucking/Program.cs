@@ -25,6 +25,6 @@ app.MapRazorComponents<App>()
     .AddInteractiveServerRenderMode();
 
 var port = Environment.GetEnvironmentVariable("PORT") ?? "8080";
-app.Urls.Add($"https://0.0.0:{port}")
+app.Urls.Add($"https://0.0.0:{port}");
 
 app.Run();
