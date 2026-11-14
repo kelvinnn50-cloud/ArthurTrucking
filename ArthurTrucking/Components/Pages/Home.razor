@@ -11,33 +11,33 @@
 <!-- SECTION 1: WEIGHT INPUTS -->
 <div class="input-group">
     <label>Tractor + Fuel Weight (lbs):</label>
-    <input type="number" @bind="tractorWeight" />
+    <input id="tractorWeight" type="number" @bind="tractorWeight" />
 </div>
 
 <div class="input-group">
     <label>Empty Trailer Weight(lbs):</label>
-    <input type="number" @bind="trailerWeight" />
+    <input id="trailerWeight" type="number" @bind="trailerWeight" />
 </div>
 
 <div class="input-group">
     <label>Freight / Cargo Weight (lbs):</label>
-    <input type="number" @bind="cargoWeight" />
+    <input id="cargoWeight" type="number" @bind="cargoWeight" />
 </div>
 
 <!-- SECTION 2 RATE & MILEAGE INPUTS -->
 <div class="input-group">
     <label>Loaded Miles:</label>
-    <input type="number" @bind="loadedMiles" />
+    <input id="loadedMiles" type="number" @bind="loadedMiles" />
 </div>
 
 <div class="input-group">
     <label>Rate Per Mile ($):</label>
-    <input type="number" step="0.01" @bind="ratePerMile" />
+    <input id="ratePerMile" type="number" step="0.01" @bind="ratePerMile" />
 </div>
 
 <div class="input-group">
     <label>Fuel Surcharge /Extra Fees ($):</label>
-    <input type="number" step="0.01" @bind="extraFees" />
+    <input id="extraFees" type="number" step="0.01" @bind="extraFees" />
 </div>
 
 <div class="button-row">
