@@ -1,7 +1,6 @@
 using ArthurTrucking.Components;
 
 var builder = WebApplication.CreateBuilder(args);
-builder.WebHost.UseStaticWebAssets();
 
 // Add services to the container.
 builder.Services.AddRazorComponents()
@@ -17,6 +16,7 @@ if (!app.Environment.IsDevelopment())
     app.UseHsts();
 }
 
+app.UseStaticFiles();
 app.UseAntiforgery();
 
 app.MapStaticAssets();
@@ -24,10 +24,8 @@ app.MapRazorComponents<App>()
     .AddInteractiveServerRenderMode();
 
 var port = Environment.GetEnvironmentVariable("PORT") ?? "8080";
-if (!string.IsNullOrEmpty(port))
-{
-    app.Urls.Clear();
-    app.Urls.Add($"http://0.0.0:{port}");
-}
+
+app.Urls.Clear();
+app.Urls.Add($"http://0.0.0:{port}");
 
 app.Run();
