@@ -6,4 +6,4 @@ RUN dotnet publish -c Release -o /app/publish
 FROM ://microsoft.com AS final
 WORKDIR /app
 COPY --from=build /app/publish .
-ENTRYPOINT ["dotnet", "ArthurTRucking.dll"]
+ENTRYPOINT ["dotnet", "ArthurTrucking.dll"]
