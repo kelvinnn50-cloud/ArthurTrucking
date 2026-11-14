@@ -2,6 +2,10 @@ using ArthurTrucking.Components;
 
 var builder = WebApplication.CreateBuilder(args);
 
+var usCulture = new CultureInfo("en-US");
+CultureInfo.DefaultThreadCurrentCulture = usCulture;
+CultureInfo.DefaultThreadCurrentUICulture = usCulture;
+
 // Add services to the container.
 builder.Services.AddRazorComponents()
     .AddInteractiveServerComponents();
