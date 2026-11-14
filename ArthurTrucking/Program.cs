@@ -3,7 +3,8 @@ using ArthurTrucking.Components;
 var builder = WebApplication.CreateBuilder(new WebApplicationOptions
                                           {
                                           Args = args,
-                                          ContentRootPath = AppContext.BaseDirectory
+                                          ContentRootPath = AppContext.BaseDirectory,
+                                          WebRootPath = Path.Combine(AppContext.BaseDirectory, "wwwroot")
                                           });
 
 // Add services to the container.
